@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-camera package.
 #
 # SPDX-FileCopyrightText: 2024, 2025, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-camera\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-25 01:28+0000\n"
-"PO-Revision-Date: 2026-03-03 13:26+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -63,7 +64,8 @@ msgstr "Kamera"
 msgid ""
 "An error occurred: \"%1\". Please consider restarting the application if it "
 "stopped working."
-msgstr "Kļūda: „%1“. Apsveriet pārstartēt programmu, ja tā nedarbojas."
+msgstr ""
+"Radās kļūda: „%1“. Ja lietotne vairs nedarbojas, apsveriet tās pārstartēšanu."
 
 #: src/contents/ui/camera/CameraPage.qml:47
 #, kde-format
@@ -71,8 +73,8 @@ msgid ""
 "The video encoder is struggling to keep up. Try lowering your recording "
 "settings to improve performance."
 msgstr ""
-"Video kodētājam rodas problēmas paspēt. Mēģiniet uzlabot veiktspēju, "
-"samazinot ierakstīšanas iestatījumus."
+"Video kodētājs netiek līdzi. Mēģiniet uzlabot veiktspēju, samazinot "
+"ierakstīšanas iestatījumus."
 
 #: src/contents/ui/camera/CameraPage.qml:65
 #, kde-format
@@ -147,7 +149,7 @@ msgstr "Video ieraksta kvalitāte"
 #: src/contents/ui/SettingsDialog.qml:53
 #, kde-format
 msgid "Video recording frame rate"
-msgstr "Video reģistrēšanas kadru ātrums"
+msgstr "Video ieraksta kadru ātrums"
 
 #: src/contents/ui/SettingsDialog.qml:63
 #, kde-format
@@ -197,7 +199,7 @@ msgstr "Zema kvalitāte"
 #: src/contents/ui/SettingsDialog.qml:169
 #, kde-format
 msgid "Normal quality"
-msgstr "Normāla kvalitāte"
+msgstr "Parasta kvalitāte"
 
 #: src/contents/ui/SettingsDialog.qml:170
 #, kde-format
@@ -212,7 +214,7 @@ msgstr "Ļoti augsta kvalitāte"
 #: src/contents/ui/SettingsDialog.qml:203
 #, kde-format
 msgid "Video Recording Framerate"
-msgstr "Video ieraksta kadru nomaiņas ātrums"
+msgstr "Video ieraksta kadru ātrums"
 
 #: src/contents/ui/SettingsDialog.qml:247
 #, kde-format
@@ -227,7 +229,7 @@ msgstr "Atlasīt kameru"
 #: src/contents/ui/SettingsDialog.qml:338
 #, kde-format
 msgid "Output filename pattern"
-msgstr "Izvades ceļa nosaukuma paraugs"
+msgstr "Izvades datņu nosaukumu paraugs"
 
 #: src/main.cpp:70
 #, kde-format
